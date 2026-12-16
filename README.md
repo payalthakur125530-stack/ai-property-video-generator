@@ -4,8 +4,9 @@ A complete, production-style prototype that turns property details + photos into
 
 Built as a technical assessment for a real-estate technology company.
 
----
-## Demo Link: https://ai-property-video-generator-n2anqmumvko288h52fnuca.streamlit.app/
+## Demo Link: 
+https://ai-property-video-generator-n2anqmumvko288h52fnuca.streamlit.app/
+
 ## Features
 
 | Feature | Implementation |
